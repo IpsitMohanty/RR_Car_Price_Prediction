@@ -1,6 +1,6 @@
 # Used Car Price Prediction
 
-This is my assignment on predicting used car prices from AutoScout listings, using Linear, Ridge and Lasso regression.
+This is my project on predicting used car prices from AutoScout listings, using Linear, Ridge and Lasso regression.
 
 ## What I did
 - Cleaned the data, removed duplicates and handled outliers
